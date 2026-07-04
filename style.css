@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+}
+body{
+    background-color: black;
+    color: white;
+    padding: 1rem;
+}
+.top{
+    background-color: #1e1e1e;
+    width: 20%;
+    justify-content: center;
+    padding: 0.5rem;
+    margin-top: 2%;
+}
+.name{
+    animation: change 5s infinite;
+}
+@keyframes change{
+    0%{
+        color: white;
+    }
+    25%{
+        color: blue;
+    }
+    50%{
+        color: lime;
+    }
+    75%{
+        color: orange;
+    }
+    100%{
+        color: orangered;
+    }
+}
+.lang{
+    margin-top: 8%;
+    display: flex;
+    justify-content: space-between;
+}
+.intr{
+    margin-top: -41%;
+    margin-left: 23%;
+    background-image: url(../../Documents/bg.jpeg);
+    padding: 1rem;
+}
+.intr button{
+    background-color: orange;
+    color: white;
+    width: 20%;
+    padding: 0.3rem;
+    font-weight: bold;
+    border: none;
+}
+.intr button:hover{
+    background-color: black;
+    border: 1px solid orange;
+    color: orange;
+    cursor: pointer;
+}
+.proj{
+    margin-left: 23%;
+    display: flex;
+    gap: 23%;
+    color: orange;
+}
+.splty{
+    margin-left: 22%;
+    justify-content: center;
+    display: flex;
+    gap: 10px;
+}
+.all{
+    background-color: #1e1e1e;
+    color: white;
+    width: 30%;
+    margin-top: 4%;
+    padding: 0.5rem;
+}
+.now{
+    display: flex;
+    gap: 10%;
+}
+.now p{
+    background-color: orangered; 
+    padding: 0.2rem; 
+    width: 25%; 
+    border-radius: 16px;
+    text-align: center;
+    font-weight: bold;
+}
+.overview{
+    background-color: #1e1e1e;
+    padding: 1rem;
+    display: flex;
+    gap: 15%;
+    justify-content: center;
+    text-align: left;
+}
+.me{
+    width: 40%;
+    padding: 0.5rem;
+}
+.step{
+    background-image: url(../../Documents/Bgrs.jpeg);
+    display: flex;
+    align-items: center;
+    gap: 10%;
+    padding: 1rem;
+}
+.bod{
+    padding: 0;
+}
+.strt{
+    width: 50%;
+    margin-left: -2%;
+}
+.bnt{
+    background-color: orange;
+    color: white;
+    font-weight: bold;
+    width: 30%;
+    border: none;
+    padding: 0.3rem;
+}
+.bnt:hover{
+    background-color: black;
+    border: 1px solid orange;
+    cursor: pointer;
+    color: orange;
+}
